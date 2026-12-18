@@ -563,3 +563,8 @@
 {"test_name": "shopping-list.spec.ts > Editing an item \u203a edit an item [fragile: fixed wait]", "status": "passed", "run_id": "50050838602", "timestamp": "2026-12-17T12:18:52.174341+00:00"}
 {"test_name": "shopping-list.spec.ts > Editing an item \u203a edit an item [robust: condition wait]", "status": "passed", "run_id": "50050838602", "timestamp": "2026-12-17T12:18:52.174341+00:00"}
 {"test_name": "shopping-list.spec.ts > delete an item from the category", "status": "passed", "run_id": "50050838602", "timestamp": "2026-12-17T12:18:52.174341+00:00"}
+{"test_name": "shopping-list.spec.ts > user can log in and reach a category", "status": "failed", "run_id": "50290105472", "timestamp": "2026-12-18T11:57:54.085431+00:00"}
+{"test_name": "shopping-list.spec.ts > add an item to the category", "status": "passed", "run_id": "50290105472", "timestamp": "2026-12-18T11:57:54.085431+00:00"}
+{"test_name": "shopping-list.spec.ts > Editing an item \u203a edit an item [fragile: fixed wait]", "status": "passed", "run_id": "50290105472", "timestamp": "2026-12-18T11:57:54.085431+00:00"}
+{"test_name": "shopping-list.spec.ts > Editing an item \u203a edit an item [robust: condition wait]", "status": "passed", "run_id": "50290105472", "timestamp": "2026-12-18T11:57:54.085431+00:00"}
+{"test_name": "shopping-list.spec.ts > delete an item from the category", "status": "passed", "run_id": "50290105472", "timestamp": "2026-12-18T11:57:54.085431+00:00"}
