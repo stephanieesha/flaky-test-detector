@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T13:26:50.944186+00:00",
+  "generated_at": "2026-12-23T13:03:46.733812+00:00",
   "quarantined_tests": [
     {
       "test_name": "shopping-list.spec.ts > user can log in and reach a category",
-      "total_runs": 118,
+      "total_runs": 119,
       "pass_count": 80,
-      "fail_count": 38,
-      "flip_rate": 0.368,
-      "last_seen": "2026-12-22T13:26:50.851551+00:00"
+      "fail_count": 39,
+      "flip_rate": 0.373,
+      "last_seen": "2026-12-23T13:03:46.509969+00:00"
     }
   ]
 }
